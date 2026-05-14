@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-Hello Git
-Main branch change
-Unstaged change
-=======
+
+Hello Gits
 Test branch content
->>>>>>> test
